@@ -18,8 +18,8 @@ pour vous aider dans la création de vos cours.
 La plateforme est améliorée grâce à vos retours, n’hésitez pas à nous les partager à contact@modulo-info.ch !
 
 .. toctree::
-   :name: Première année
-   :caption: Première année
+   :name: Thématiques
+   :caption: Thématiques
    :maxdepth: 3
    :hidden:
 
@@ -28,16 +28,7 @@ La plateforme est améliorée grâce à vos retours, n’hésitez pas à nous le
    algo/index
    archi/index
    resx/index
-   enjx1/index
-
-.. toctree::
-   :name: Deuxième année
-   :caption: Deuxième année
-   :maxdepth: 3
-   :hidden:
-
-   algo2/index
-   enjx2/index
+   enjx/index
 
 .. toctree::
    :name: Culture numérique

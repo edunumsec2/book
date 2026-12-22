@@ -1,4 +1,4 @@
-# Enjeux sociaux I
+# Enjeux sociaux
 
 ```{toctree}
 :maxdepth: 1
