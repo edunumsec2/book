@@ -1,7 +1,7 @@
 (appr:repinfo:intro)=
 # Introduction {yearbadge}`1`
 
-Dans ce chapitre, on s’intéresse à la manière dont un {glo}`ordinateur|ordinateur` représente l’information afin de pouvoir la traiter automatiquement. En informatique, l’information est un élément de connaissance — texte, image, son, etc. — pouvant être {glo}numerisation|numérisée, {glo}stockage|stockée et/ou {glo}transmission|transmise au moyen d’un support et d’un mode de codification normalisé.
+Dans ce chapitre, on s’intéresse à la manière dont un {glo}`ordinateur|ordinateur` représente l’information afin de pouvoir la traiter automatiquement. En informatique, l’information est un élément de connaissance — texte, image, son, etc. — pouvant être {glo}`numerisation|numérisée`, {glo}`stockage|stockée` et/ou {glo}`transmission|transmise` au moyen d’un support et d’un mode de codification normalisé.
 
 
 ````{didyouknow} 
@@ -9,7 +9,7 @@ Dans ce chapitre, on s’intéresse à la manière dont un {glo}`ordinateur|ordi
 Le mot **informatique** est la concaténation de «&nbsp;information&nbsp;» et «&nbsp;automatique&nbsp;».
 ````
 
-Une des questions centrales de ce chapitre est d’identifier les caractéristiques de la transformation du réel qui donnent une représentation assez précise pour que les ordinateurs puissent la {glo}traitement|traiter de manière fiable.
+Une des questions centrales de ce chapitre est d’identifier les caractéristiques de la transformation du réel qui donnent une représentation assez précise pour que les ordinateurs puissent la {glo}`traitement|traiter` de manière fiable.
 
 Mais avant de découvrir le code choisi pour représenter l’information à l’intérieur d’un ordinateur, passons en revue plusieurs alphabets et systèmes de représentation de l’information qui ont été utilisés au cours de l’histoire.
 
