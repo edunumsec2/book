@@ -10,6 +10,11 @@ Au niveau de la durée, chaque chapitre est conçu comme un **cours de 2 périod
 
 Le troisième chapitre, « Des algorithmes aux programmes », ne peut être traité qu'après avoir vu le thème programmation, car il fait le lien entre les algorithmes et les programmes.
 
+Le septième chapitre, « Les algorithmes de tris [complément] » ne doit être parcouru **que si le temps le permet**. Ce chapitre a pour fonction de faire le lien avec les apprentissages de la première année, et de consolider les notions de « complexité » et « diviser pour régner » nouvellement apprises, en les réinvestissant sur d'autres exemples.
+
+Le dernier chapitre, « Récursivité [en options] » est prévu **uniquement pour les élèves motivés**, qui maîtrisent déjà les contenus obligatoires. La récursivité n'est pas au plan d'études, car c'est un concept qui s'approprie sur la durée.
+
+
 <div id="philosophie"></div>
 
 ### Cadre des « Cinq Co »
@@ -91,7 +96,7 @@ Cognition Review of Instructional Manipulatives. Educational Psychology Review,
 Varela, F., Thomson, E., & Rosch, E. (1991). The embodied mind: Cognitive science
 and human experience. MIT Press.
 
-Viau, R. (2004).  La motivation : condition au plaisir d’apprendre et d’enseigner en contexte scolaire. 3e congrès des chercheurs en Éducation, Bruxelles.
+Viau, R. (2004). La motivation : condition au plaisir d’apprendre et d’enseigner en contexte scolaire. 3e congrès des chercheurs en Éducation, Bruxelles.
 
 
 

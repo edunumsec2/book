@@ -24,9 +24,10 @@ La plateforme est améliorée grâce à vos retours, n’hésitez pas à nous le
    :hidden:
 
    rep-info/index
-   prog1/index
-   algo1/index
+   prog/index
+   algo/index
    archi/index
+   resx/index
    enjx1/index
 
 .. toctree::
@@ -36,7 +37,6 @@ La plateforme est améliorée grâce à vos retours, n’hésitez pas à nous le
    :hidden:
 
    algo2/index
-   resx/index
    enjx2/index
 
 .. toctree::

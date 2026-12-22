@@ -1,6 +1,6 @@
-# Programmation I
+# Programmation
 
-Le plan d'études pour l'informatique en tant que discipline obligatoire à l'École de maturité propose les contenus suivants pour **l'introduction à la programmation**, ici appelée programmation I : 
+Le plan d'études pour l'informatique en tant que discipline obligatoire à l'École de maturité propose les contenus suivants pour **l'introduction à la programmation**: 
 
 - Instructions séquentielles
 - Structures de données

@@ -190,7 +190,7 @@ Placés à la fin ces chapitres permettent de déboucher sur un projet de progra
 
 ## Evaluation
 
-Avant d'évaluer la programmation il faut définir ce qu'on veut évaluer: Un code fait en peu de lignes, un code bien commenté, un code qui fonctionne, un code utilisant les apprentissages faits en cours ou tout à la fois ? Les différentes sensibilités sont défendables pour autant qu'elles aient été enseignées. Au delà de ces réflexions voici des outils vous permettant de mettre en place des évaluations de programmations:
+Avant d'évaluer la programmation, il faut définir ce qu'on veut évaluer: Un code fait en peu de lignes, un code bien commenté, un code qui fonctionne, un code utilisant les apprentissages faits en cours ou tout à la fois ? Les différentes sensibilités sont défendables pour autant qu'elles aient été enseignées. Au delà de ces réflexions voici des outils vous permettant de mettre en place des évaluations de programmations:
 
 ### CodeRunner sur Moodle
 

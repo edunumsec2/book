@@ -1,16 +1,21 @@
-# Algorithmique I
+# Algorithmique
 
-La thématique ***Algorithmique I*** s'articule autour de trois chapitres dans la partie *Apprendre* :
+La thématique ***Algorithmique*** s'articule autour de huit chapitres dans la partie *Apprendre* :
 
 1. Les algorithmes
 2. Trie, cherche et trouve
 3. Des algorithmes aux programmes 
+4. Terminaison et complexité
+5. Algorithmes de recherche
+6. Algorithmes de tri [complément]
+7. Algorithmes heuristiques
+8. Récursivité [en option]
 
 précédés par une introduction et suivis d'une conclusion.
 
 Ces chapitres sont également disponibles sous la forme d'un **document imprimable**, un ***pdf téléchargeable*** en haut de la page d'accueil de la thématique.
 
-Dans la partie *Enseigner*, quatre <a href="../algo/activ/index.html">activités</a> complètent les ressources.
+Dans la partie *Enseigner*, six <a href="../algo/activ/index.html">activités</a> complètent les ressources.
 
 Les solutions aux exercices supplémentaires de la partie *Apprendre* se trouvent également dans la partie *Enseigner*, dans le chapitre <a href="../algo/exo/solutions.html"> Solutions des exercices </a>.
 
