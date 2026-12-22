@@ -1,4 +1,4 @@
-# Portes logiques
+# Portes logiques {yearbadge}`1`
 
 Les portes logiques sont des composants électroniques (eux-mêmes constitués en général de transistors et résistances)
 qui ont une ou plusieurs entrées binaires (c'est-à-dire 0 ou 1) et qui combinent ces entrées pour produire une sortie

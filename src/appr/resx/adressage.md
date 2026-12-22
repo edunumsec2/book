@@ -1,4 +1,4 @@
-# Adressage
+# Adressage {yearbadge}`2`
 
 L'adresse est une notion importante en communication, qui permet à une personne ou une machine de s'adresser à une autre personne ou machine spécifique.
 Le rôle d'un système d'adressage, tel que celui de la poste, est de permettre d'identifier et de joindre une destination sans ambiguïté, et c'est pour ceci que

@@ -1,4 +1,4 @@
-# Introduction
+# Introduction {yearbadge}`1`
 
 
 Dans ce chapitre, nous abordons la question de l'architecture des ordinateurs, c'est-à-dire les multiples couches physiques qui rendent

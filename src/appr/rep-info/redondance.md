@@ -1,5 +1,5 @@
 (appr:repinfo:redondance)=
-# Redondance
+# Redondance {yearbadge}`1`
 
 Est-il possible de concevoir un objet qui ne tombe jamais en panne ?
 

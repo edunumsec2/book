@@ -1,4 +1,4 @@
-# Conclusion
+# Conclusion {yearbadge}`2`
 
 En quelques décennies, Internet est passé d'un moyen de communication et
 d'échange utilsés par des communautés relativement restreintes issues du monde

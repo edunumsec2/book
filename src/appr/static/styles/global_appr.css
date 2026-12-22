@@ -103,3 +103,19 @@ figure {
 
 }
 
+.yearbadge {
+    position: absolute;
+    right: 0;
+}
+
+.yearbadge img {
+    width: 45px;
+}
+
+.sidebar-tree .yearbadge {
+    display: none;
+}
+
+h1 {
+    position: relative;
+}

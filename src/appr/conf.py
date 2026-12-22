@@ -52,6 +52,7 @@ extensions = [
     'media',
     'breaks',
     'todo',
+    'yearbadge',
     'sphinx.ext.todo'
 ]
 

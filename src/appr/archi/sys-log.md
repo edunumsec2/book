@@ -1,4 +1,4 @@
-# Circuits logiques
+# Circuits logiques {yearbadge}`1`
 
 Les portes logiques peuvent être combinées entre elles pour former des circuits logiques qui réalisent
 des fonctions logiques ou binaires. Certains circuits logiques réalisent des calculs sur des nombres binaires,

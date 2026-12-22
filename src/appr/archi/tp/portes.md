@@ -1,4 +1,4 @@
-# Portes logiques
+# Portes logiques {yearbadge}`1`
 
 Dans ce chapitre, nous allons explorer les portes logiques NON, OU et ET.
 

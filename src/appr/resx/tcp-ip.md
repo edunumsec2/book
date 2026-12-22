@@ -1,4 +1,4 @@
-# Paquets et protocoles
+# Paquets et protocoles {yearbadge}`2`
 
 Une fois que l'on connait l'adresse d'un destinataire, il est possible d'établir un contact et de lui transmettre de
 l'information. Sur Internet, ceci se fait en découpant cette information en petits paquets que l'on étiquette de façon

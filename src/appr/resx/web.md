@@ -1,4 +1,4 @@
-# World Wide Web
+# World Wide Web {yearbadge}`2`
 
 Le **World Wide Web** (WWW), littéralement la « toile (d’araignée) mondiale », est un système qui permet de consulter avec un
 navigateur, à travers l'Internet, des pages accessibles sur des sites.

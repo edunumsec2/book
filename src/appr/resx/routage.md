@@ -1,4 +1,4 @@
-# Routage
+# Routage {yearbadge}`2`
 
 Le **routage** est le mécanisme par lequel des chemins sont sélectionnés dans un réseau pour acheminer les données d'un expéditeur jusqu'à une destination.
 

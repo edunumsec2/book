@@ -1,5 +1,5 @@
 (archi.tp)=
-# Travaux pratiques
+# Travaux pratiques {yearbadge}`1`
 
 ```{toctree}
 :maxdepth: 2

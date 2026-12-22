@@ -1,5 +1,5 @@
 (appr:repinfo:intro)=
-# Introduction
+# Introduction {yearbadge}`1`
 
 Dans ce chapitre, on s’intéresse à la manière dont un {glo}`ordinateur|ordinateur` représente l’information afin de pouvoir la traiter automatiquement. En informatique, l’information est un élément de connaissance — texte, image, son, etc. — pouvant être {glo}numerisation|numérisée, {glo}stockage|stockée et/ou {glo}transmission|transmise au moyen d’un support et d’un mode de codification normalisé.
 

@@ -1,4 +1,4 @@
-# Introduction
+# Introduction {yearbadge}`2`
 
 Internet est une infrastructure essentielle qui a complètement changé notre vie, que ce soit dans les
 relations sociales, l'éducation, la recherche, le commerce, la santé, etc. Dans ce chapitre, nous allons voir, dans les grands principes, comment
